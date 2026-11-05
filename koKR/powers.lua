@@ -2,7 +2,7 @@ local L = LibStub("AceLocale-3.0"):NewLocale("WowVision", "koKR")
 if not L then return end
 
 L["alternate"] = "보조 자원"
-L["alternate encounter"] = "전투 보조 자원"
+L["alternate encounter"] = "우두머리 전투 보조 자원"
 L["alternate mount"] = "탈것 보조 자원"
 L["alternate quest"] = "퀘스트 보조 자원"
 L["arcane charges"] = "비전 충전물"

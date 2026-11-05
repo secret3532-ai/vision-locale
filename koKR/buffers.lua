@@ -48,7 +48,7 @@ L["no focus"] = "주시 대상 없음"
 L["no pet"] = "소환수 없음"
 L["stacks"] = "중첩"
 L["Gone"] = "사라짐"
-L["unavailable"] = "사용 불가"
+L["unavailable"] = "확인 불가"
 
 -- Dynamic Buffers
 L["General"] = "일반"
