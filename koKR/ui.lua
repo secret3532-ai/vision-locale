@@ -21,7 +21,7 @@ L["Count Elite Enemies Only"] = "정예 적만 세기"
 L["Turn on enemy nameplates to count enemies"] = "적을 세려면 적 이름표를 켜십시오"
 L["Announce Crowd Control"] = "군중 제어 알림"
 L["With Spell Names"] = "주문 이름 포함"
-L["Without Names"] = "이름 없이"
+L["Without Names"] = "이름 미포함"
 L["Crowd Control Ended Alert"] = "군중 제어 종료 경보"
 L["controlled"] = "제어됨"
 
