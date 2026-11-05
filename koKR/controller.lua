@@ -34,6 +34,6 @@ L["Both Triggers Bar"] = "양쪽 트리거 단축바"
 
 -- The gamepad main menu (camelot/gamepadRadial.lua).
 L["Gamepad Main Menu"] = "게임패드 주 메뉴"
-L["Page %d of %d"] = "%2$d페이지 중 %1$d페이지"
+L["Page %d of %d"] = "페이지 %d of %d"
 L["opened"] = "열림"
 L["Not supported yet"] = "아직 지원하지 않음"

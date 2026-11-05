@@ -2,10 +2,10 @@ local L = LibStub("AceLocale-3.0"):NewLocale("WowVision", "koKR")
 if not L then return end
 
 L["Bindings"] = "단축키"
-L["This input already exists for this binding."] = "이 단축키에 이미 있는 입력입니다."
+L["This input already exists for this binding."] = "이 단축키에 이미 있는 입력."
 L["This input conflicts with"] = "이 입력과 충돌하는 단축키"
-L["Cannot remove; Binding must have at least one input."] = "제거할 수 없습니다; 단축키에는 입력이 하나 이상 있어야 합니다."
-L["Cannot replace this binding as it requires at least one input."] = "이 단축키는 입력이 하나 이상 필요하므로 바꿀 수 없습니다."
+L["Cannot remove; Binding must have at least one input."] = "제거 불가; 단축키에는 입력이 하나 이상 있어야 함."
+L["Cannot replace this binding as it requires at least one input."] = "이 단축키는 입력이 하나 이상 필요해서 바꿀 수 없음."
 
 L["Up"] = "위"
 L["Down"] = "아래"
