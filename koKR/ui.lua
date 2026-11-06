@@ -9,11 +9,11 @@ L["No results"] = "결과 없음"
 
 --Combat
 L["Combat"] = "전투"
-L["Combat Started Alert"] = "전투 시작 경보"
-L["Combat Ended Alert"] = "전투 종료 경보"
+L["Combat Started Alert"] = "전투 시작 알림"
+L["Combat Ended Alert"] = "전투 종료 알림"
 L["combat started"] = "전투 시작"
 L["combat ended"] = "전투 종료"
-L["Enemy Count Alert"] = "적 수 경보"
+L["Enemy Count Alert"] = "적 수 알림"
 L["Count Enemies"] = "적 수 세기"
 L["Attacking You or Your Group"] = "나 또는 내 파티나 공격대를 공격 중"
 L["Attacking You"] = "나를 공격 중"
@@ -22,7 +22,7 @@ L["Turn on enemy nameplates to count enemies"] = "적을 세려면 적 이름표
 L["Announce Crowd Control"] = "군중 제어 알림"
 L["With Spell Names"] = "주문 이름 포함"
 L["Without Names"] = "이름 미포함"
-L["Crowd Control Ended Alert"] = "군중 제어 종료 경보"
+L["Crowd Control Ended Alert"] = "군중 제어 종료 알림"
 L["controlled"] = "제어됨"
 
 L["Game Menu"] = "게임 메뉴"

@@ -46,6 +46,6 @@ L["Quest Giver"] = "퀘스트 NPC"
 L["seen"] = "발견됨"
 
 -- Quest areas (the shaded objective areas of tracked quests)
-L["Quest Area Alert"] = "퀘스트 지역 경보"
+L["Quest Area Alert"] = "퀘스트 지역 알림"
 L["Entering area"] = "지역 진입"
 L["Leaving area"] = "지역 이탈"

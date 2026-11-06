@@ -2,7 +2,7 @@ local L = LibStub("AceLocale-3.0"):NewLocale("WowVision", "koKR")
 if not L then return end
 
 L["Chat"] = "대화"
-L["Message Alert"] = "메시지 경보"
+L["Message Alert"] = "메시지 알림"
 L["Chat Tab %d"] = "대화 탭 %d"
 L["Whisper Tabs"] = "귓속말 탭"
 L["Speak Messages"] = "메시지 읽기"
