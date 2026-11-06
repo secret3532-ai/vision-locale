@@ -2,7 +2,7 @@ local L = LibStub("AceLocale-3.0"):NewLocale("WowVision", "koKR")
 if not L then return end
 
 L["Bindings"] = "단축키"
-L["This input already exists for this binding."] = "이 단축키에 이미 있는 입력."
+L["This input already exists for this binding."] = "이 입력은 이미 이 단축키에 있음."
 L["This input conflicts with"] = "이 입력과 충돌하는 단축키"
 L["Cannot remove; Binding must have at least one input."] = "제거 불가; 단축키에는 입력이 하나 이상 있어야 함."
 L["Cannot replace this binding as it requires at least one input."] = "이 단축키는 입력이 하나 이상 필요해서 바꿀 수 없음."
@@ -22,11 +22,11 @@ L["Next Window"] = "다음 창"
 L["Previous Window"] = "이전 창"
 L["Read Tooltip"] = "툴팁 읽기"
 L["Context Menu"] = "상황별 메뉴"
-L["Previous Tooltip Line"] = "이전 툴팁 줄"
-L["Next Tooltip Line"] = "다음 툴팁 줄"
+L["Previous Tooltip Line"] = "툴팁 이전 줄"
+L["Next Tooltip Line"] = "툴팁 다음 줄"
 L["Read Tooltip Left"] = "툴팁 왼쪽 읽기"
 L["Read Tooltip Right"] = "툴팁 오른쪽 읽기"
-L["Destroy Cursor Item"] = "커서 아이템 파괴"
+L["Destroy Cursor Item"] = "커서에 든 아이템 파괴"
 
 L["Previous Buffer Item"] = "이전 버퍼 항목"
 L["Next Buffer Item"] = "다음 버퍼 항목"

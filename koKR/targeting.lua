@@ -1,7 +1,7 @@
 local L = LibStub("AceLocale-3.0"):NewLocale("WowVision", "koKR")
 if not L then return end
 
-L["Targeting"] = "대상 지정"
+L["Targeting"] = "목표 선택"
 L["Hard Target"] = "하드 대상"
 L["Announce Hard Target"] = "하드 대상 알림"
 L["Target Change"] = "대상 변경"
@@ -44,11 +44,11 @@ L["default"] = "기본"
 
 L["Virtual Focus"] = "가상 주시 대상"
 L["Target Focus"] = "주시 대상 선택"
-L["Target Crowd Control"] = "대상 군중 제어 상태"
+L["Target Crowd Control"] = "대상의 군중 제어 상태"
 L["Controlled Sound"] = "군중 제어 시 소리"
 L["Free Sound"] = "군중 제어 해제 시 소리"
-L["Controlled"] = "제어됨"
-L["Free"] = "해제됨"
+L["Controlled"] = "군중 제어 중"
+L["Free"] = "군중 제어 해제"
 L["No target. Use /focus%d <name> or target a unit."] = "대상 없음. /focus%d <이름>을 사용하거나 유닛을 대상으로 지정하십시오."
 L["Open Target Menu"] = "대상 메뉴 열기"
 L["Game Default"] = "게임 기본값"
