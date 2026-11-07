@@ -309,3 +309,8 @@ L["Minimize"] = "최소화"
 -- Classic guild window (guild tab of the friends window, TBC Anniversary)
 L["Rank Name"] = "등급 이름"
 L["Permissions"] = "권한"
+
+-- Group invitation (accepted also in combat)
+L["Accept Group Invitation"] = "파티 초대 수락"
+L["Group invitation accepted"] = "파티 초대 수락함"
+L["No group invitation"] = "파티 초대 없음"

@@ -20,6 +20,8 @@ L["Aura Buffer"] = "오라 버퍼"
 L["Auras"] = "오라"
 L["Sources"] = "출처"
 L["Only My Auras"] = "내 오라만"
+L["Speak Time Remaining"] = "남은 시간 읽기"
+L["Speak Description"] = "설명 읽기"
 -- Aura buffer filters (the game's aura filter strings)
 L["Any"] = "전체"
 L["Only"] = "해당만"

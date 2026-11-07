@@ -6,6 +6,7 @@ L["UI"] = "인터페이스"
 L["Interrupt Speech on Window Close"] = "창을 닫을 때 음성 중단"
 L["Letter Navigation in Menus"] = "메뉴에서 글자로 이동"
 L["No results"] = "결과 없음"
+L["Reload, then search settings for Discord, to use this"] = "사용하려면, UI를 재시작한 뒤, 설정에서 Discord를 검색하십시오"
 
 --Combat
 L["Combat"] = "전투"
