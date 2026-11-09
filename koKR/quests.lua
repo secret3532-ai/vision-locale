@@ -54,6 +54,6 @@ L["Entering area"] = "지역 진입"
 L["Leaving area"] = "지역 이탈"
 
 -- Quest progress (the game's progress messages)
-L["Quest Progress Alert"] = "퀘스트 진행 알림"
+L["Quest Progress Alert"] = "퀘스트 진행 상황 알림"
 L["Objective Complete Alert"] = "목표 완료 알림"
 L["Quest Complete Alert"] = "퀘스트 완료 알림"
