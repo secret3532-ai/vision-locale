@@ -77,3 +77,9 @@ L["Sort"] = "정렬"
 L["Selected"] = "선택됨"
 L["Create Auction"] = "경매 시작"
 L["Item Selected"] = "아이템 선택됨"
+
+-- Scan result and cooldown wording
+L["Scan complete, %s Results in %s scanned"] = "스캔 완료, 결과 %s개, %s개 항목 스캔"
+L["%s min %s sec"] = "%s분 %s초"
+L["%s min"] = "%s분"
+L["%s sec"] = "%s초"

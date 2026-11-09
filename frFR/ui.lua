@@ -5,6 +5,7 @@ L["WowVision"] = "WowVision"
 L["UI"] = "Interface"
 L["Interrupt Speech on Window Close"] = "Interrompre la parole à la fermeture d'une fenêtre"
 L["Letter Navigation in Menus"] = "Navigation par lettres dans les menus"
+L["WowVision Sound Channel"] = "Canal sonore de WowVision"
 L["No results"] = "Aucun résultat"
 
 --Combat
@@ -239,3 +240,7 @@ L["Radio"] = "Bouton radio"
 L["Scope"] = "Portée"
 L["Global"] = "Global"
 L["Glyphs not yet implemented"] = "Glyphes pas encore implémentés"
+
+-- Same English word as Disabled / Available, but a different word in some languages
+L["SettingDisabled"] = "Désactivé"
+L["AuctionAvailable"] = "Disponible"

@@ -5,6 +5,7 @@ L["WowVision"] = "WowVision"
 L["UI"] = "인터페이스"
 L["Interrupt Speech on Window Close"] = "창을 닫을 때 음성 중단"
 L["Letter Navigation in Menus"] = "메뉴에서 글자로 이동"
+L["WowVision Sound Channel"] = "WowVision 소리 채널"
 L["No results"] = "결과 없음"
 L["Reload, then search settings for Discord, to use this"] = "사용하려면, UI를 재시작한 뒤, 설정에서 디스코드를 검색하십시오"
 
@@ -240,3 +241,7 @@ L["Radio"] = "라디오 버튼"
 L["Scope"] = "범위"
 L["Global"] = "전역"
 L["Glyphs not yet implemented"] = "문양은 아직 구현되지 않음"
+
+-- Same English word as Disabled / Available, but a different word in some languages
+L["SettingDisabled"] = "사용 안 함"
+L["AuctionAvailable"] = "구매 가능 수량"

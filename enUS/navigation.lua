@@ -36,10 +36,12 @@ L["Play Sound on Follow or Unfollow"] = true
 
 --Maps
 L["Maps"] = true
+L["Beacon and Routes"] = true
 L["Zone Changed Alert"] = true
 L["Subzone Changed Alert"] = true
 L["Beacon"] = true
 L["Beacon Sound"] = true
+L["Beacon Volume"] = true
 L["Beacon Aligned"] = true
 L["Beacon Off Course"] = true
 L["Waypoint Reached"] = true
@@ -157,6 +159,7 @@ L["approximate, %d yards"] = true
 L["auctioneer"] = true
 L["banker"] = true
 L["book"] = true
+L["cave"] = true
 L["chair"] = true
 L["chest"] = true
 L["door"] = true
@@ -177,6 +180,7 @@ L["no path from here"] = true
 L["object"] = true
 L["object type %s"] = true
 L["portal"] = true
+L["quest exploration"] = true
 L["quest item"] = true
 L["ship"] = true
 L["sign"] = true
@@ -254,6 +258,7 @@ L["Target Radius Around the Network (Yards)"] = true
 L["Height Tolerance of a Floor (Yards)"] = true
 L["Step Back at Gates"] = true
 L["Prepare Neighbouring Zones"] = true
+L["Names in Your Language"] = true
 L["Searching the route to %s"] = true
 L["En route to %s, waypoint %d of %d"] = true
 L["Waiting for the far end of %s"] = true
@@ -262,6 +267,7 @@ L["At a dock, waiting"] = true
 -- WowNav fishing spots
 L["Fishing spot on the shore: %s"] = true
 L["Fishing spot on pier or quay: %s"] = true
+L["Central point: %s"] = true
 L["%s reached. The water is %s. Cast range about %d to %d yards. Press I to turn to the water."] = true
 L["%s reached. Cast range about %d to %d yards. Press I to turn to the water."] = true
 L["straight ahead"] = true
@@ -317,6 +323,9 @@ L["Route to the Nearest Unvisited of the Same Name"] = true
 L["Direct to the Nearest Unvisited of the Same Name"] = true
 L["Choose a destination in the navigation window first"] = true
 L["No unvisited %s found"] = true
+L["Auto Direct"] = true
+L["Auto Route"] = true
+L["Auto mode needs Visited Waypoints switched on"] = true
 
 -- The route to the target (core/navigation/targetRoute.lua)
 L["Route to Your Target"] = true

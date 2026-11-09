@@ -4,6 +4,7 @@ if not L then return end
 -- Quests module (Questie-backed quest data)
 L["Nearby Level Range"] = "주변 레벨 범위"
 L["Include Repeatable Quests"] = "반복 가능 퀘스트 포함"
+L["Sort Quests by Proximity"] = "가까운 순으로 퀘스트 정렬"
 L["Questie is not loaded"] = "Questie 불러오지 않음"
 L["Questie is still loading"] = "Questie 불러오는 중"
 L["No nearby quests"] = "주변 퀘스트 없음"
@@ -51,3 +52,8 @@ L["seen"] = "발견됨"
 L["Quest Area Alert"] = "퀘스트 지역 알림"
 L["Entering area"] = "지역 진입"
 L["Leaving area"] = "지역 이탈"
+
+-- Quest progress (the game's progress messages)
+L["Quest Progress Alert"] = "퀘스트 진행 알림"
+L["Objective Complete Alert"] = "목표 완료 알림"
+L["Quest Complete Alert"] = "퀘스트 완료 알림"

@@ -206,6 +206,7 @@ L["Favorite"] = "즐겨찾기"
 
 --Training
 L["Training"] = "훈련"
+L["Training point cost: %d"] = "훈련 포인트 비용: %d"
 L["Macro Text"] = "매크로 내용"
 L["Friends"] = "친구"
 L["Away"] = "자리 비움"
