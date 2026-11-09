@@ -55,3 +55,5 @@ L["unavailable"] = "확인 불가"
 -- Dynamic Buffers
 L["General"] = "일반"
 L["Invert Item Direction"] = "항목 방향 반전"
+L["Always Start at Top"] = "항상 맨 위에서 시작"
+L["Sounds When Opening and Closing"] = "열고 닫을 때 소리"
