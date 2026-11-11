@@ -7,6 +7,7 @@ L["Chat Tab %d"] = "대화 탭 %d"
 L["Whisper Tabs"] = "귓속말 탭"
 L["Speak Messages"] = "메시지 읽기"
 L["When the Tab Is Shown"] = "탭이 표시될 때"
+L["Addon Messages in Chat"] = "애드온 메시지를 대화창에 표시"
 
 -- Chat line parts (the clickable pieces of a message)
 L["Previous Link in Message"] = "메시지의 이전 링크"

@@ -35,6 +35,8 @@ L["turned"] = "회전"
 L["combat"] = "전투"
 L["mouse"] = "마우스"
 L["mouselook"] = "마우스 시점"
+-- the scan stopped: a spell waits to be placed on the ground
+L["targeting"] = "목표 선택"
 L["window"] = "창"
 L["Turn on friendly NPC nameplates to learn NPC names"] = "NPC 이름을 알아내려면 아군 NPC 이름표를 켜십시오"
 L["Points of Interest"] = "주요 관심 지점"
