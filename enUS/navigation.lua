@@ -9,6 +9,7 @@ L["%d remaining"] = true
 
 --Compass
 L["Compass"] = true
+L["Environmental Alerts"] = true
 L["Speak Compass Direction"] = true
 L["north"] = true
 L["northeast"] = true
@@ -30,6 +31,8 @@ L["Swimming Alert"] = true
 L["swimming"] = true
 L["Diving Alert"] = true
 L["diving"] = true
+L["Breath Alert"] = true
+L["Breath Step"] = true
 
 --Follow
 L["Follow"] = true
@@ -86,6 +89,17 @@ L["Ignore Jumps"] = true
 L["Delay (milliseconds)"] = true
 L["Turn to Waypoint"] = true
 L["Turning is not available here"] = true
+-- Turn to a unit (core/navigation/maps/turnToUnit.lua)
+L["Turn to Target"] = true
+L["Turn to Focus"] = true
+L["Turn to Unit"] = true
+L["Facing Unit"] = true
+L["No focus"] = true
+L["No nameplate"] = true
+L["Lost the nameplate"] = true
+L["Nameplate position is hidden here"] = true
+L["Could not turn to it"] = true
+L["Friendly nameplates are hidden here"] = true
 L["Pitch Lock"] = true
 L["WowVision set the camera to always follow behind your character, which turning to waypoints needs. You can change the camera following style in the game options under Controls."] = true
 L["No active waypoint"] = true
@@ -210,6 +224,9 @@ L["The nearest %d of %d results"] = true
 L["WowNav catalogue not usable: %s"] = true
 L["Dock %s reached. Wait here for %s. Board when you hear it arrive."] = true
 L[" The beacon shows the boarding direction; I turns you toward it."] = true
+L[" Next point: %s."] = true
+L["Target is above, about %d yards."] = true
+L["Target is below, about %d yards."] = true
 L["Destination dock %s noted. Wait for the vehicle, board by ear and get off at the destination stop. Then choose the dock again for the way on foot."] = true
 L["the Deeprun Tram"] = true
 L["the ship"] = true
@@ -309,6 +326,7 @@ L["orientation point"] = true
 L["transport"] = true
 L["live target"] = true
 L["On the ship to %s"] = true
+L["On the zeppelin to %s"] = true
 L["In the tram toward %s"] = true
 L["The boarding point proof or the map changed; guidance ended"] = true
 L["height %d"] = true
