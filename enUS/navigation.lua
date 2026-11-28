@@ -4,6 +4,12 @@ L["Navigation"] = true
 L["Auto-move to Interact Target"] = true
 L["Automatically Navigate to Corpse"] = true
 L["Announce Remaining Waypoints"] = true
+-- its dropdown (Always and Never live in targeting and monitors)
+L["The Last 10"] = true
+L["The Last 5"] = true
+L["The Last One"] = true
+L["The Last 10 Percent"] = true
+L["Every 10"] = true
 L["Guess the Start From the Last Height"] = true
 L["Close All Windows When a Route Starts"] = true
 L["%d remaining"] = true
@@ -145,11 +151,15 @@ L["No network point near the target"] = true
 L["One waypoint back"] = true
 L["Portal to %s"] = true
 L["Road Preference (Percent Longer)"] = true
+L["Safe Routes (Percent Longer)"] = true
+L["Keep walking straight on; the route goes on by itself after the transition"] = true
 L["Avoid Enemy Outposts"] = true
 L["Route ended"] = true
 L["Routes from WowNav"] = true
 L["Searching a new route"] = true
 L["Searching the route again with the new road preference"] = true
+L["Searching the route again with the new safety setting"] = true
+L["The route leads %d yards near monsters, the shortest route %d yards."] = true
 L["Ship dock to %s"] = true
 L["Target position reached"] = true
 L["The route goes on"] = true
@@ -356,3 +366,8 @@ L["No route to your target"] = true
 L["Your floor is not clear here. Choose your start."] = true
 L["no entry"] = true
 L["unreachable"] = true
+
+-- what the player bumps into (bumps.lua)
+L["Name What I Bump Into"] = true
+L["wall"] = true
+L["wall of %s"] = true
