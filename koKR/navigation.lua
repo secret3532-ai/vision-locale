@@ -5,6 +5,7 @@ L["Navigation"] = "길 안내"
 L["Auto-move to Interact Target"] = "상호작용 대상으로 자동 이동"
 L["Automatically Navigate to Corpse"] = "시체로 자동 길 안내"
 L["Announce Remaining Waypoints"] = "남은 경유지 수 알림"
+L["Guess the Start From the Last Height"] = "마지막 높이에서 시작점 추정"
 L["Close All Windows When a Route Starts"] = "경로 시작 시 모든 창 닫기"
 L["%d remaining"] = "%d개 남음"
 
