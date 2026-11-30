@@ -57,3 +57,8 @@ L["General"] = "일반"
 L["Invert Item Direction"] = "항목 방향 반전"
 L["Always Start at Top"] = "항상 맨 위에서 시작"
 L["Sounds When Opening and Closing"] = "열고 닫을 때 소리"
+
+-- Player auras: every buff and debuff on the player, in one key and one list
+L["Player Auras"] = "내 오라"
+L["Speak Player Auras"] = "내 오라 말하기"
+L["Auras are not available."] = "오라를 확인할 수 없습니다."

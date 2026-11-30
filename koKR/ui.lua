@@ -306,3 +306,13 @@ L["Audio Assist Your Health Style"] = "음성 지원 내 생명력 형식"
 L["Audio Assist Target Health Style"] = "음성 지원 대상 생명력 형식"
 L["Audio Assist Resource"] = "음성 지원 자원"
 L["Audio Assist You Are Targeted"] = "음성 지원 내가 대상으로 지정됨"
+-- The interact key in the report: the game's name of the action, the key, what held the key
+L["%s set to %s"] = "%s: %s|1으로;로; 설정"
+L["%s set to %s, in place of %s"] = "%s: %s 대신 %s|1으로;로; 설정"
+L["%s (%s is used by %s)"] = "%s(%s: %s에서 사용 중)"
+
+-- Said at login while the game's interact action has no key (gameDefaults.checkInteractKey):
+-- the action's name in the game, the UI menu, the Apply Recommended Game Settings button
+L["Say at Login When Interact With Target Has No Key"] = "대상과 상호 작용에 단축키가 없으면 로그인할 때 말하기"
+L["Interact With Target"] = "대상과 상호 작용"
+L["The game's action %s has no key, so you cannot talk to characters or loot from the keyboard. To set it to G: press Shift+F1, open %s, and choose %s. Or give it a key of your own in the game's key bindings."] = "게임 동작 %s 항목에 단축키가 없어 키보드로 캐릭터와 대화하거나 전리품을 획득할 수 없습니다. G로 설정하려면 Shift+F1을 누르고 %s 메뉴를 연 다음 %s 항목을 선택하십시오. 또는 게임 단축키 설정에서 원하는 키를 지정하십시오."

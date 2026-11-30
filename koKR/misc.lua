@@ -28,3 +28,6 @@ L["%s more"] = "%s 높음"
 L["%s less"] = "%s 낮음"
 L["%s: %s"] = "%s: %s"
 L["No difference in stats"] = "능력치 차이 없음"
+
+-- Said at login when the game's setting for custom scripts is off (core/scriptsCheck.lua)
+L["WowVision's keys do not work yet, because the game is not set to run custom scripts. Close the game, run the WowVision Updater, then start the game again."] = "게임에서 사용자 정의 스크립트를 실행하도록 설정되지 않아 아직 WowVision 단축키가 작동하지 않습니다. 게임을 종료하고 WowVision 업데이트 프로그램을 실행한 다음 게임을 다시 시작하세요."
